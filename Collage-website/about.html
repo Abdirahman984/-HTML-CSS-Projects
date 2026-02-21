@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- --------Header-------- -->
+    <header class="sub-header">
+        <nav>
+            <div class="logo"><img src="/eduford_img/logo.png" alt=""></div>
+            <div class="nav-links" id="nav-links">
+                <i class="fa-solid fa-rectangle-xmark" onclick="hidemenu()"></i>
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="/📁project-1/about.html">ABOUT</a></li>
+                    <li><a href="#">COURSES</a></li>
+                    <li><a href="#">BLOG</a></li>
+                    <li><a href="#">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa-solid fa-bars" onclick="showmenu()"></i>
+        </nav>
+        <div class="text-center">
+            <h1>world biggest university</h1>
+            <p>provides millions of students with affordable and flexible access to higher education.  <br>
+            It empowers learners from remote and underserved communities to achieve their academic and career goals.</p>
+            <a href="" class="hero-btn">visit to know more</a>
+        </div>
+    </header>
+
+<!-- -------------footer--------- -->
+ <footer>
+    <h2>about us</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Minima recusandae ad culpa dolor ea harum?</p>
+    <div class="icons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-whatsapp"></i>
+    </div>
+    <p class="para">Made by Abdirahman Ali Bakal <i class="fa-regular fa-heart"></i> 2026</p>
+ </footer>
+
+
+
+
+
+    <script>
+        const navlink = document.getElementById("nav-links");
+
+        function showmenu() {
+            navlink.style.right = "0";
+        }
+
+        function hidemenu() {
+            navlink.style.right = "-200px";
+        }
+    </script>
+
+</body>
+</html>

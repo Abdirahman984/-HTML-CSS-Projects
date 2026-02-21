@@ -1,0 +1,642 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+ 
+ /* <!-- --------HEADER SECTION-------- --> */
+
+header{
+background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(/Resturant-website/images/background-1.jpg);
+color: white;
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+max-width: 100%;
+/* max-height: 100vh; */
+
+}
+#image-bg{
+ background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(/Resturant-website/images/background-2.jpg);
+color: white;
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+max-width: 100%; 
+padding: 150px; 
+ text-align: center; 
+ text-transform: capitalize; 
+}
+ 
+.logo{
+    font-size: 24px;
+    color:white;
+    font-family: serif;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+nav{
+ position: fixed;   
+ top: 0;
+ left: 0;
+ width: 100%;
+ z-index: 1000;
+ background-color: lightgreen;
+ color: white;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    
+}
+.nav-links{
+ display: flex;   
+ gap: 40px;
+}
+
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+}
+.nav-links a::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #f44336;
+  transition: 0.3s ease;
+}
+
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+
+
+ ul li{
+    list-style-type: none;
+}
+ ul li a{
+    color: white;
+ }
+.text{
+ padding: 150px; 
+ text-align: center; 
+ text-transform: capitalize; 
+}
+.text h1{
+  font-size: 50px;  
+}
+.text p{
+ color: #778;   
+}
+.hero-btn{
+border: 1px solid black;    
+border-radius: 10px;
+padding: 10px 38px;
+font-size: 18px;
+text-transform: capitalize;
+margin-top: 14px;
+background-color: orangered;
+border: none;
+cursor: pointer;
+color: white;
+transition: 0.5s;
+
+}
+.hero-btn:hover{
+    background-color:deeppink;
+    cursor: pointer;
+    box-shadow: 4px 5px 20px orchid;
+}
+.text-{
+ max-width: 100%; 
+ margin: 0 auto;  
+ text-align: center;
+ padding: 80px;
+ background-color: #fff;
+ text-transform: capitalize;
+}
+.hero-section{
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    background-color: #EAEFEF;
+    padding: 30px;
+   
+} 
+
+.hero{
+/* width: 300px;     */
+box-shadow: 2px 4px 5px rgb(170, 163, 163);
+ padding: 18px;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ text-transform: capitalize;
+ flex-wrap: wrap;
+ border: none;
+ border-radius: 10px;
+ transition: 0.5s;
+}
+
+.hero:hover{
+box-shadow: 10px 10px 20px #777;
+cursor: pointer;
+
+}
+.hero img{
+    width: 300px;
+    height: 300px;
+   
+}
+.card-btn{
+    padding: 8px 25px;
+    border: none;
+    background-color: green;
+    color: white;
+    margin-top: 8px;
+    font-size: 15px;
+    text-transform: capitalize;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.card-btn i{
+    font-size: 19px;
+}
+.card-btn:hover{
+box-shadow: 2px 10px 20px green;
+cursor: pointer;
+}
+
+.price{
+  color: #666;  
+  font-weight: bold;
+
+}
+.test{
+  max-width: 100%;  
+  margin: 0 auto;
+  text-align: center;
+  padding: 100px;
+  text-transform: capitalize;
+}
+
+.test h2{
+ margin-bottom: 10px;   
+ font-family: serif;
+}
+.test p{
+    color: #666;
+}
+
+.drinks-section{
+    max-width: 100%;
+   display: flex;
+   justify-content: center;
+   flex-wrap: wrap;
+   gap: 30px;
+   text-transform: capitalize;
+   background-color: #EAEFEF;
+   padding: 20px;
+}
+
+.drink{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+    
+}
+.drink:hover{
+ box-shadow: 20px 10px 10px #ccc;   
+}
+
+.drink img{
+    width: 300px;
+   height: 450px;
+}
+
+.tea-section{
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.tea{
+    padding: 50px;
+    max-width: 90%;
+    margin: 0 auto;
+    text-align: center;
+    text-transform: capitalize;
+    
+}
+
+.tea-time{
+width: 300px;    
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-transform: capitalize;
+}
+.tea-time:hover{
+box-shadow: 2px 4px 5px #cccc;
+}
+
+.tea-time img{
+width: 300px;
+height: 300px;
+}
+
+.offer{
+    width: 80%;
+    padding: 100px;
+    margin: 0 auto;
+    text-align: center;
+    text-transform: capitalize;
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(155, 149, 149, 0.7)), url(/Resturant-website/images/background-img.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+.offer h2{
+   margin-bottom: 8px; 
+}
+
+.why{
+    padding: 10px;
+    margin: 0 auto;
+    text-align: center;
+    /* background-color: black; */
+    color:blue;
+    font-size: 20px;
+    width: 60%;
+}
+
+.reasons{
+    max-width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    margin: 0 auto;
+}
+.reason{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.715);
+    color: #Fff;
+    padding: 20px;
+    transition: 0.5s;
+}
+.reason:hover{
+box-shadow: 5px 5px 5px #778;
+cursor: pointer;
+}
+
+.reason img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.review-section{
+max-width: 100%;
+display: flex;   
+ justify-content: center;
+ gap: 20px;
+}
+
+.review{
+    display: flex;
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: aquamarine;
+    width: 300px;
+    text-align: left;
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+    
+}
+
+.review img{
+width: 80x; 
+height: 80px;   
+border-radius: 50%;
+
+}
+.review p i{
+    font-size: 18px;
+    color: orange;
+}
+.cos{
+ width: 80%;   
+ margin: 0 auto;
+text-align: center;
+/* background-color: black; */
+color: blue;
+margin-top: 20px;
+margin: 0 120px;
+}
+
+.review:hover{
+box-shadow: 2px 3px 14px #ccc;    
+}
+
+
+
+footer {
+width: 100%;   
+text-transform: capitalize; 
+padding: 70px;
+background-color: black;
+color: white;
+border-radius: 10px;
+border: none;
+}
+.container{
+width: 100%;
+display: flex;
+justify-content: space-around;
+align-items: center;
+gap: 20px;
+transition: 0.5s;
+
+}
+
+.about-us {
+ display: flex;  
+ flex-direction: column; 
+ justify-content: center;
+ align-items: center;
+ text-align: center; 
+ margin-bottom: 8px;
+ padding: 10px;
+}
+
+.links{
+display: flex;    
+flex-direction: column;
+align-items: center;
+gap: 10px;
+}
+.container i{
+color: white;
+font-size: 20px;
+}
+.container li{
+list-style-type: none;
+}
+.container a{
+    color: white;
+}
+.contact{
+display: flex; 
+justify-content: center; 
+flex-direction: column;
+align-items: center;  
+gap: 10px;
+}
+.follow-us{
+display: flex; 
+flex-direction: column;   
+justify-content: center;
+align-items: center;
+gap: 10px;
+}
+
+/* .container:hover{
+
+} */
+
+.container .links li a:hover{
+background-color: green;    
+color: white;
+padding: 4px 12px;
+border: none;
+/* border-radius: 10px; */
+box-shadow: 2px 4px 5px white;
+cursor: pointer;
+
+}
+
+.map{
+max-width: 100%;   
+height: auto; 
+text-transform: capitalize;
+}
+.map h2{
+margin-bottom: 20px;   
+text-align: center; 
+color: blue;
+padding: 12px;
+}
+.map:hover{
+/* background-color: #cccc;    
+color: white; */
+box-shadow: 20px 10px 10px 5px #ccc;
+cursor: pointer;
+}
+
+
+
+/* -----------contact page css------------ */
+.contact-us-page{
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(/Resturant-website/images/menu-room.jpg);
+    background-position: center;
+    background-size: cover;
+    padding: 280px;
+    background-repeat: no-repeat;
+    color: white;
+}
+.contact-us-page .card-1 {
+ text-align: center; 
+ margin-top: -100px;  
+ text-transform: capitalize;
+}
+.contact-us-page .card-1 h2{
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.card-2{
+display: flex;  
+justify-content: center;  
+gap: 100px;
+align-items: center;
+}
+.card-a{
+display: flex;  
+flex-direction: column; 
+align-items: center; 
+text-transform: capitalize;
+  background: rgba(255, 255, 255, 0.1);
+color: white;
+padding: 20px;
+border: none;
+border-radius: 10px;
+width: 250px;
+height: 100px;
+margin-top: -150px;
+}
+.card-a i{
+    font-size: 22px;
+    color:coral;
+    margin-right: 9px;
+}
+.get-in-touch{
+padding: 20px;
+max-width: 100%;
+
+}
+#mapp{
+    margin-bottom: 20px;
+}
+
+
+.get{
+    text-align: center;
+    padding: 15px;
+    text-transform: capitalize;
+    font-family: serif;
+    font-size: 35px;
+    color: blue;
+   
+}
+
+.card-3{
+display: flex;
+justify-content: center;
+gap: 50px;
+}
+.card-3 form{
+ border-radius: 5px;
+ background-color: #f2f2f2;
+ padding: 20px;
+ text-transform: capitalize;
+ width: 400px;
+ height: auto;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ 
+}
+form .label{
+display: block;   
+text-transform: capitalize; 
+}
+.input {
+width: 100%;  
+padding: 12px;  
+text-transform: capitalize;
+margin: 10px 0;
+border: none;
+border-radius: 5px;
+}
+
+#textarea{
+padding: 30px;
+border: none;
+border-radius: 5px;
+width: 100%;
+}
+.submit{
+padding: 8px 34px;  
+border: none;  
+border-radius: 5px;
+background-color: green;
+color: white;
+text-align: center;
+margin: 10px 0;
+text-transform: capitalize;
+font-size: 16px;
+font-weight: bold;
+}
+.submit:hover{
+box-shadow: 20px 30px 20px lightgreen;  
+cursor: pointer;  
+}
+
+.img-26 h2{
+font-size: 30px;
+padding: 5px;
+text-transform: capitalize;
+color: blue;
+}
+
+
+.img-26 p{
+color: #777;
+}
+
+.make-reservation{
+max-width: 100%; 
+display: flex; 
+justify-content: center;
+gap: 40px;
+}
+
+.make{
+text-align: center;  
+padding: 10px;  
+text-transform: capitalize;
+font-size: 35px;
+color: blue;
+}
+
+.cart{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+/* background-color: rgb(120, 116, 116); */
+background-color: rgba(0, 0, 0, 0.658);
+color: white;
+padding: 16px 30px;
+width: 200px;
+height: 100px;
+}
+.cart label{
+font-size: 20px;  
+font-weight: bold;  
+text-transform: capitalize;
+}
+.cart input{
+padding: 4px 8px;    
+}
+#btn{
+display: block;
+margin: 0 auto;
+margin-top: 20px;
+padding: 8px 45px;
+}
+
+
+/* ----------------responsive design ------------ */
+
+
